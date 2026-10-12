@@ -30,16 +30,16 @@
 ## ブログ📝
 
 <!-- BLOG-POST-LIST:START -->
-- [Fizz Buzz](https://okuzawats.com/blog/fizzbuzz/)
-- [「表層UIデザインの解剖学 ユーザーの知覚に訴える「見た目」の作り方」を読みました📚](https://okuzawats.com/blog/user-interface/)
+- [「表層UIデザインの解剖学 ユーザーの知覚に訴える「見た目」の作り方」を読んだ📚](https://okuzawats.com/blog/user-interface/)
 - [Elixirへの誘い](https://okuzawats.com/blog/elixir/)
-- [開発速度の暴力](https://okuzawats.com/blog/speed/)
-- [蔵書印を作りました](https://okuzawats.com/blog/library-stamp/)
 - [2025年のふりかえり](https://okuzawats.com/blog/looking-back-2025/)
 - [『「わかってもらう」ということ』とソフトウェア開発](https://okuzawats.com/blog/communication/)
-- [ピザ2枚ルールを超えて〜ピザ2.3枚ルールの提案🍕](https://okuzawats.com/blog/two-pizza-rule/)
 - [Spotifyモデルにおけるギルド](https://okuzawats.com/blog/guild/)
 - [ツールとしてのカンバン、思想としてのカンバン](https://okuzawats.com/blog/kanban/)
+- [Dartのオプショナルタイピング（任意の型付け）](https://okuzawats.com/blog/dart-optional-typing/)
+- [テスト駆動開発（TDD）と五輪書](https://okuzawats.com/blog/the-book-of-five-rings/)
+- [2024年のふりかえり](https://okuzawats.com/blog/looking-back-2024/)
+- [「Go言語でつくるインタプリタ」を読んだ📚](https://okuzawats.com/blog/writing-an-interpreter-in-go/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 登壇資料🎙️
