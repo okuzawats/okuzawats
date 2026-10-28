@@ -30,6 +30,7 @@
 ## ブログ📝
 
 <!-- BLOG-POST-LIST:START -->
+- [1on1ミーティング](https://okuzawats.com/blog/one-on-one-meeting/)
 - [PhoenixプロジェクトをCloud Runにデプロイする](https://okuzawats.com/blog/deploy-phoenix-to-cloud-run/)
 - [「表層UIデザインの解剖学 ユーザーの知覚に訴える「見た目」の作り方」を読んだ📚](https://okuzawats.com/blog/user-interface/)
 - [Elixirへの誘い](https://okuzawats.com/blog/elixir/)
@@ -39,7 +40,6 @@
 - [ツールとしてのカンバン、思想としてのカンバン](https://okuzawats.com/blog/kanban/)
 - [Dartのオプショナルタイピング（任意の型付け）](https://okuzawats.com/blog/dart-optional-typing/)
 - [テスト駆動開発（TDD）と五輪書](https://okuzawats.com/blog/the-book-of-five-rings/)
-- [2024年のふりかえり](https://okuzawats.com/blog/looking-back-2024/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 登壇資料🎙️
